@@ -18,6 +18,7 @@
 	"main": "index.css",
 	"types": "index.d.ts",
 	"scripts": {
+		"build:fonts": "./build.sh",
 		"version": "git add -A",
 		"postversion": "git push && git push --tags",
 		"fmt": "oxfmt",
@@ -25,8 +26,7 @@
 	},
 	"devDependencies": {
 		"@types/node": "^24.12.4",
-		"oxfmt": "^0.52.0",
-		"ttf2woff2": "^8.0.1"
+		"oxfmt": "^0.52.0"
 	},
 	"packageManager": "pnpm@11.5.0+sha512.dbfcc4f81cf48597afd4bc391ffdf12c11f1a9fb83a395bfa6b0a2d9cc2fd8ffebafdb1ccbd529632153f793904c2615b7f09fe1a345473fd1c35845172a8eb1"
 }
