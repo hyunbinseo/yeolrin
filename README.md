@@ -78,3 +78,11 @@ body {
 	font-family: 'Yeolrin Myeongjo', serif;
 }
 ```
+
+## 빌드
+
+`.woff2` 파일은 `.ttf` 원본에서 TrueType 힌팅을 빼고 만듭니다. Windows는 힌팅을 적용해 본문 크기에서 획을 빠뜨리기 때문입니다 (예: 24px에서 `들`이 `늘`로 보임).
+
+```shell
+uv run build.py
+```
